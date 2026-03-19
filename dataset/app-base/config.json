@@ -1,0 +1,16 @@
+{
+  "app": {
+    "nombre": "TaskManager Pro",
+    "version": "1.0.0",
+    "idioma": "es"
+  },
+  "tareas": {
+    "max_titulo": 100,
+    "max_descripcion": 500,
+    "prioridades": ["baja", "media", "alta"]
+  },
+  "ui": {
+    "tema": "claro",
+    "tareas_por_pagina": 10
+  }
+}

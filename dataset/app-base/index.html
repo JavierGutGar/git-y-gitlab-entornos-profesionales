@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskManager Pro</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>TaskManager Pro</h1>
+        <p>Gestión de tareas para equipos</p>
+    </header>
+
+    <main>
+        <section id="nueva-tarea">
+            <h2>Nueva tarea</h2>
+            <form id="form-tarea">
+                <input type="text" id="titulo" placeholder="Título de la tarea" required>
+                <textarea id="descripcion" placeholder="Descripción"></textarea>
+                <select id="prioridad">
+                    <option value="baja">Baja</option>
+                    <option value="media" selected>Media</option>
+                    <option value="alta">Alta</option>
+                </select>
+                <button type="submit">Añadir tarea</button>
+            </form>
+        </section>
+
+        <section id="lista-tareas">
+            <h2>Tareas pendientes</h2>
+            <div id="tareas-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>TaskManager Pro v1.0.0</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
