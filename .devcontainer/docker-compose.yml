@@ -24,13 +24,8 @@ services:
         puma['max_threads'] = 2
         sidekiq['max_concurrency'] = 5
         postgresql['shared_buffers'] = "128MB"
-        prometheus_monitoring['enable'] = false
-        grafana['enable'] = false
-        alertmanager['enable'] = false
-        node_exporter['enable'] = false
-        redis_exporter['enable'] = false
-        postgres_exporter['enable'] = false
-        gitlab_exporter['enable'] = false
+        # Monitoring/observabilidad desactivada para reducir consumo.
+        # Nota: en algunas versiones de GitLab no están soportadas todas las opciones (ej. grafana).
         gitlab_rails['env'] = { 'MALLOC_CONF' => 'dirty_decay_ms:1000,muzzy_decay_ms:1000' }
         gitaly['configuration'] = { concurrency: [{ rpc: '/gitaly.SmartHTTPService/PostReceivePack', max_per_repo: 3 }] }
     volumes:
