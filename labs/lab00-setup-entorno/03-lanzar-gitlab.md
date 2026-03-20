@@ -8,16 +8,16 @@ Ejecutar el script `init.sh` que inicia GitLab en un contenedor Docker dentro de
 
 ### 1. Ejecuta el script de inicialización
 
-Desde la raíz del repositorio, ejecuta:
+El script se encuentra en `setup/init.sh`. Desde la raíz del repositorio, ejecuta:
 
 ```bash
-./init.sh
+bash setup/init.sh
 ```
 
 O si no tienes permisos de ejecución:
 
 ```bash
-bash init.sh
+bash setup/init.sh
 ```
 
 ### 2. Comprende qué hace el script

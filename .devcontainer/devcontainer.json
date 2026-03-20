@@ -4,6 +4,9 @@
   "service": "workspace",
   "workspaceFolder": "/workspace",
   "forwardPorts": [8080],
+  "features": {
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {}
+  },
   "portsAttributes": {
     "8080": {
       "label": "GitLab CE",
